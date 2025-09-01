@@ -66,7 +66,7 @@ Before starting the installation, ensure you have the following installed:
 
 ```bash
 # 1. Clone the repository
-git clone <repository-url>
+git clone https://github.com/usman766/hurak-laravel-test
 cd hurak-laravel-test
 
 # 2. Install PHP dependencies
